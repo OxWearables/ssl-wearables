@@ -414,7 +414,7 @@ def load_data(
             dtype={"x": "f4", "y": "f4", "z": "f4", "annotation": annot_type},
         )
 
-    data, _ = actipy.process(data, sample_rate, verbose=False)
+    data, _ = actipy.process(data, sample_rate=sample_rate, verbose=False)
 
     return data
 
